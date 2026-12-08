@@ -1,0 +1,1 @@
+{"name": "com.ytsidekick.video", "description": "YT Sidekick Video", "type": "stdio", "path": "host.cmd", "allowed_origins": ["chrome-extension://mbndpoalmpanicndgdocnnblheddadci/"]}

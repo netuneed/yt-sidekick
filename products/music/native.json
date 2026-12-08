@@ -1,0 +1,1 @@
+{"name": "com.ytsidekick.music", "description": "YT Sidekick Music", "type": "stdio", "path": "host.cmd", "allowed_origins": ["chrome-extension://clgdddmgmapofoamhdkbplfdafnjbcng/"]}

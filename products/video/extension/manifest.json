@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "YT Sidekick Video by Ynot?",
+  "version": "2.4.1",
+  "description": "Download a YouTube video with its audio.",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "panel.js"
+      ],
+      "css": [
+        "panel.css"
+      ]
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAql9almwlRRipYfTZ6X73ABOabiSKrqP2dpJYePBvpwlwD60ejWDsT9QBCtYs9wk4USSGsI2tCAFV5hIiRDlhfxsCeW8bYUA4N09cwlssaaEDYwRYhjoEZ/0UdEUkUSmPGC9yT8Bjo41Tdl7GISmGXhxgwIIcAjNsD+8G9iMmAh3cSpgjM+RuZUtZC9/y7sW39odV2PNnCC3ZmiNtQAQ8C6HBNJf0+VUu7vXYp0nyEeOdzAJ0mLWzx5sCwqWvt+7TgyoPThYApnEeKg+yBmFDz+PFLdjsAsdLMLfo1Xw+RaGBqvLvzFc2UmyRQ9ZrsAxDOR4bRz1r1Kgui5AaBn/ItwIDAQAB",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

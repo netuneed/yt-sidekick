@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "YT Sidekick Music by Ynot?",
+  "version": "2.4.1",
+  "description": "Identify credited music and save matching tracks to your music library.",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "panel.js"
+      ],
+      "css": [
+        "panel.css"
+      ]
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxERT7UIerHMKbarCvJBqX5QButSimxZH1LjFFqhbn3LFJldNyd35IDT6GM2Hn2z0wDQWCWCi1Xo9dJW7v6oM7A/6KJsXL2Ump7SiIbTvI+g3TOE6UpJ5c3DygLBZdx5fgriuxLA4N7u7wu5/ktHewkbg+vaZDsYiPrvOt2CTC5fqK/0WOalFrpYcyKkOvDYwVcau1ygbg2H6dO/+5W0XhHfgNJ2gSU8C9gkCYvvJH+vDrCYsYrDrxoOev1iCbttDJsfYDP83MF9WhKs8Vr0qxDR3aYL27eE/BhxHeqHlTvrXMT+O41eB6JOqPiPo3srzlD0jMmFuIdTCUG3oAK7pZwIDAQAB",
+  "options_page": "accounts.html",
+  "action": {
+    "default_title": "YT Sidekick settings",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

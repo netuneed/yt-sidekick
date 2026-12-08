@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "YT Sidekick Frames by Ynot?",
+  "version": "2.5.0",
+  "description": "Save a PNG of the current YouTube video frame.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "panel.js"
+      ],
+      "css": [
+        "panel.css"
+      ]
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkTGUS7wX/YPEYSKWOtaOvRxsb3qrIOF0NkLr5OE841Pz2snNdGFwJcLExFNL1Bk0qyJfNMqDlHtYUaGiJAEit77cyggwnsWqQwQaDAd0WMJzhtlPd9XBXgWUfRPwIBVkVujsbNOTjybJXcHa/YMhnGIWbYprzI1aCNWf65gaCycytFGS/HehPkAxVVwVv4jJKnGYdfIXUVYHnkmVZZOU2XjBVvWaYaqZ9EjLbENh5zx1zeUZZKHtq2RiPBxrGORTr0SEzuBybLEs98ml6fcYQSvTni6etm9xTKfpC2b7dGAA/LayhEF058fUBDL6+wBtpa0hBCt7d8Z6Cw+gzxMjXQIDAQAB",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

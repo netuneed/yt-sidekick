@@ -1,0 +1,30 @@
+#sidekick-frames {display:inline-flex; flex:0 0 auto; align-self:center; margin-inline-start:6px; order:1; font:500 14px/1.4 Roboto,Arial,sans-serif; color:var(--yt-spec-text-primary,CanvasText)}
+#sidekick-frames button {font:inherit; color:inherit; border:0; cursor:pointer}
+#sidekick-frames .row button {display:grid; place-items:center; width:36px; height:36px; padding:0; border-radius:50%; background:var(--yt-spec-badge-chip-background,rgba(128,128,128,.15))}
+#sidekick-frames .row button::before {content:''; width:22px; height:22px; background:currentColor; mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%207h4l2-3h4l2%203h4v13H4z%20M16%2013a4%204%200%201%201-8%200%204%204%200%200%201%208%200z%22/%3E%3C/svg%3E") center/contain no-repeat}
+#sidekick-frames button:hover {background:var(--yt-spec-button-chip-background-hover,rgba(128,128,128,.28))}
+#sidekick-frames button:focus-visible {outline:2px solid var(--yt-spec-call-to-action,#389cff); outline-offset:2px}
+#sidekick-frames button:disabled {opacity:.65; cursor:progress}
+#sidekick-frames .sidekick-popup {position:fixed; inset:auto; margin:0; box-sizing:border-box; width:max-content; max-width:min(300px,calc(100vw - 16px)); border:none; border-radius:12px; padding:12px; color:inherit; background:var(--yt-spec-menu-background,var(--yt-spec-base-background,Canvas)); box-shadow:0 4px 20px #0004}
+#sidekick-frames .sidekick-popup button {display:flex; align-items:center; gap:9px; background:transparent; padding:8px; border-radius:8px; width:100%; text-align:left}
+#sidekick-frames .sidekick-popup button:hover {background:var(--yt-spec-badge-chip-background,#8882)}
+#sidekick-frames .status:not(:empty) {padding:2px 6px}
+
+
+#sidekick-frames {--sk-text:#0f0f0f;--sk-chip:#f2f2f2;--sk-hover:#e5e5e5;--sk-menu:#fff;color:var(--sk-text);color-scheme:light}
+html[dark] #sidekick-frames, html[dark-theme] #sidekick-frames {--sk-text:#f1f1f1;--sk-chip:#272727;--sk-hover:#3f3f3f;--sk-menu:#282828;color-scheme:dark}
+#sidekick-frames .row button {width:var(--sidekick-size,40px);height:var(--sidekick-size,40px);background:var(--sk-chip);color:var(--sk-text)}
+#sidekick-frames .row button::before {width:60%;height:60%}
+#sidekick-frames .row button:hover, #sidekick-frames .sidekick-popup button:hover {background:var(--sk-hover)}
+#sidekick-frames .sidekick-popup {color:var(--sk-text);background:var(--sk-menu)}
+#sidekick-frames .sidekick-popup button, #sidekick-frames .status {color:var(--sk-text)}
+
+#sidekick-frames .sidekick-live {position:absolute;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#sidekick-frames .sidekick-tip {position:fixed;inset:auto;margin:0;box-sizing:border-box;max-width:min(280px,calc(100vw - 16px));pointer-events:none;border:0;border-radius:4px;padding:8px;background:#606060;color:#fff;font:400 12px/18px Roboto,Arial,sans-serif}
+#sidekick-frames .row button:active {transform:scale(.94)}
+#sidekick-frames .row button[data-state=busy]::before {mask:none;box-sizing:border-box;width:48%;height:48%;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;background:none;animation:sidekick-frames-spin .8s linear infinite}
+#sidekick-frames .row button[data-state=done]::before {mask:none;box-sizing:border-box;width:34%;height:19%;border:solid currentColor;border-width:0 0 2.5px 2.5px;background:none;transform:rotate(-45deg);animation:sidekick-frames-done .23s ease-out}
+#sidekick-frames .row button[data-state=error]::before {content:'!';mask:none;background:none;width:auto;height:auto;color:var(--sk-text);font:bold 20px/1 Roboto,Arial,sans-serif}
+@keyframes sidekick-frames-spin {to{transform:rotate(360deg)}}
+@keyframes sidekick-frames-done {from{opacity:0;transform:scale(.7) rotate(-45deg)}}
+@media(prefers-reduced-motion:reduce){#sidekick-frames .row button[data-state]::before{animation:none}#sidekick-frames .row button:active{transform:none}}
